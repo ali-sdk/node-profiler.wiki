@@ -76,6 +76,9 @@ var test = function () {
 ### Optimized too many times
 该函数被优化太多次数（依然没有成功），放弃优化。
 
+### Assignment to parameter in arguments object
+赋值给形参中的参数。这会导致优化失败。
+
 ### Bad value context for arguments value
 
 DONT_OPTIMIZE_NODE(ModuleDeclaration)
