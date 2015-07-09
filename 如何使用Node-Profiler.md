@@ -35,9 +35,9 @@ webkit-devtools-agent: Websockets service started on 0.0.0.0:9999  <==启动成�
 Error: listen EADDRINUSE           <== 可能是由于端口被占用
 ```
 
-成功启动后，则用chrome(推荐)手动打开url (http://alinode.aliyun.com/node-profiler/inspector.html?host=localhost:9999&page=0)
+成功启动后，则用chrome(推荐)手动打开url (http://alinode.aliyun.com/profiler/inspector.html?host=localhost:9999&page=0)
 出现如下界面：
-![](http://img2.tbcdn.cn/L1/461/1/068a5ef80dd484f5c2b3b3e12fab70c0969d9a64)
+![](http://aligitlab.oss-cn-hangzhou-zmf.aliyuncs.com/uploads/v8/node-profiler/e4f140be91/1.jpg)
 
 默认**Collect JavaSript Cpu Profile**，单击**Strat**。
 
