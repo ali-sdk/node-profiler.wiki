@@ -55,10 +55,10 @@ UI 栏目 | 示意
 ----   | ----
 Self | exclusive time
 Total | inclusive time
-**Function** | 函数名称 script : line
 **# of Hidden Classes** | 隐藏类个数
 **Bailout** | v8中提取的最后一次去优化原因
-
+**Function** | 函数名称 script : line
+**红色表示函数未被优化， 淡蓝色表示函数被V8优化过。**
 
 ### 注意事项
 * 该工具目前只支持X64平台（Linux, Mac, Win)。
