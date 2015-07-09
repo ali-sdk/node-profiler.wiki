@@ -73,6 +73,9 @@ var test = function () {
 ### Yield
 带有`yield`语句的Generator函数无法被V8优化。
 
+### Optimized too many times
+该函数被优化太多次数（依然没有成功），放弃优化。
+
 ### Bad value context for arguments value
 
 DONT_OPTIMIZE_NODE(ModuleDeclaration)
