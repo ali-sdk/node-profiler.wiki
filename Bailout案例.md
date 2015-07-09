@@ -64,7 +64,7 @@ var test = function () {
 频繁更动变量的属性，造成内联缓存不稳定
 
 ### Unexpected hidden class
-
+无法复用隐藏类
 ### Insufficient type feedback for generic named load
 
 ### Unknown map in polymorphic load
