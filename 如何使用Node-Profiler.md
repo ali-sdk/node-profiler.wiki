@@ -37,7 +37,7 @@ Error: listen EADDRINUSE           <== 可能是由于端口被占用
 
 成功启动后，则用chrome(推荐)手动打开url (http://alinode.aliyun.com/profiler/inspector.html?host=localhost:9999&page=0)
 出现如下界面：
-![](http://aligitlab.oss-cn-hangzhou-zmf.aliyuncs.com/uploads/v8/node-profiler/e4f140be91/1.jpg)
+![](https://cloud.githubusercontent.com/assets/3832082/8587127/7b54f88c-262a-11e5-9298-3a49c2b71d7c.jpg)
 
 默认**Collect JavaSript Cpu Profile**，单击**Strat**。
 
@@ -46,7 +46,7 @@ Error: listen EADDRINUSE           <== 可能是由于端口被占用
 $ wrk http://localhost:1334/
 ```
 点击**Stop**，得到如下图的结果：
-![](http://img1.tbcdn.cn/L1/461/1/eaeb46da8363085c03c16db10d968a0b7e9cc096)
+![](https://cloud.githubusercontent.com/assets/3832082/8587247/8dc33cbc-262b-11e5-8a10-59c8f9de280e.jpg)
 
 可以看到更多关于函数在运行时的信息。
 
@@ -56,7 +56,7 @@ UI 栏目 | 示意
 Self | exclusive time
 Total | inclusive time
 **Function** | 函数名称 script : line
-**Optimized** | 是否优化
+**# of Hidden Classes** | 隐藏类个数
 **Bailout** | v8中提取的最后一次去优化原因
 
 
