@@ -61,6 +61,7 @@ var test = function () {
 ```
 
 ### Inline cache unstable
+频繁更动变量的属性，造成内联缓存不稳定
 
 ### Unexpected hidden class
 
