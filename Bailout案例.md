@@ -60,6 +60,29 @@ var test = function () {
 };
 ```
 
+### ForInStatement is not fast case
+用for in来进行迭代并不是一种高效的做法。例如：
+
+```js
+var a = function () {
+  var ret = 0;
+  for (var key in obj) {
+    ret += obj[key];
+  }
+  return ret;
+};
+```
+改进方式是使用`Object.keys()`取出keys，然后再进行普通的for循环：
+```
+var b = function () {
+  var ret = 0;
+  var keys = Object.keys(obj);
+  for (var i = 0; i < keys.length; i++) {
+    ret += obj[keys[i]];
+  }
+  return ret;
+};
+```
 ### Inline cache unstable
 频繁更动变量的属性，造成内联缓存不稳定
 
