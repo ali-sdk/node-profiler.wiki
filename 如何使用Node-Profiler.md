@@ -40,7 +40,7 @@ Error: listen EADDRINUSE           <== 可能是由于端口被占用
 出现如下界面：
 ![](https://cloud.githubusercontent.com/assets/3832082/8587127/7b54f88c-262a-11e5-9298-3a49c2b71d7c.jpg)
 
-默认**Collect JavaSript CPU Profile**，单击**Strat**。
+默认**Collect JavaSript CPU Profile**，单击**Start**。
 
 可以采用压测脚本实现对服务进行压力测试，保证更多的结果：
 ```shell
